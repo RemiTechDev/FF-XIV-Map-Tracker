@@ -64,7 +64,6 @@ const dictionaries = {
 
         // Statistics
         analyticsEyebrow: "ANALITYKA",
-        statisticsDashboard: "Panel statystyk",
         statisticsIntro: "Analizuj liczbę map, portale oraz rentowność w Gil.",
         allTime: "Cały okres",
         last30Days: "Ostatnie 30 dni",
@@ -82,30 +81,20 @@ const dictionaries = {
 
         // Guide & FAQ
         guideEyebrow: "JAK KORZYSTAĆ",
-        guideTitle: "Poradnik",
         guideIntro: "Krótka instrukcja trackera, statystyk i kopii zapasowych.",
-        guideStep1Short: "Wybierz mapę",
-        guideStep2Short: "Wpisz wyniki",
-        guideStep3Short: "Zapisz sesję",
-        guideStep4Short: "Sprawdź statystyki",
-        guideStep5Short: "Zrób backup",
         guideChooseTitle: "Wybierz Treasure Map",
         guideChooseText: "Wybierz mapę, którą robisz. Aplikacja zna jej poziom, typ oraz informację, czy może otworzyć " +
             "portal do treasure dungeonu.",
         guideResultsTitle: "Wpisz wynik sesji",
         guideResultsText: "Zapisz liczbę ukończonych map, otwartych portali, clearów, zarobiony Gil oraz łączny " +
-            "koszt zakupu map.",
+            "koszt zakupu map. Po dodaniu sesji dane są przechowywane w tej przeglądarce.",
         guideStatsTitle: "Czytaj statystyki",
-        guideStatsText: "Portal rate liczony jest wyłącznie dla map, które mogą otworzyć portal. Clear rate " +
-            "liczony jest z otwartych portali. Zysk to zarobiony Gil minus koszt map.",
+        guideStatsText: "Portal rate to odsetek otwartych portali wśród ukończonych map oznaczonych w bazie jako " +
+            "mogące otworzyć portal. Clear rate liczony jest z otwartych portali. Zysk to zarobiony Gil minus koszt map.",
         guideBackupTitle: "Eksport i przywracanie",
         guideBackupText: "Sama aplikacja zostaje na GitHub Pages. JSON służy do przenoszenia i odtwarzania" +
             " wyłącznie danych trackera, a XLSX, ODS i CSV są raportami.",
         faqTitle: "Najczęstsze pytania",
-        faqPortalQ: "Co jest liczone do portal rate?",
-        faqPortalA: "Mianownikiem są wyłącznie ukończone mapy oznaczone w bazie jako mogące otworzyć portal.",
-        faqProfitQ: "Czym jest zysk netto?",
-        faqProfitA: "Zysk netto = zarobiony Gil − łączny koszt zakupionych map.",
         faqStorageQ: "Gdzie zapisują się moje dane?",
         faqStorageA: "Dane są zapisywane w tej przeglądarce przez localStorage. Aktualizacja aplikacji pod tym" +
             " samym adresem GitHub Pages nie wymaga kopiowania aplikacji; przed czyszczeniem danych witryny lub " +
@@ -215,7 +204,6 @@ const dictionaries = {
 
         // Statistics
         analyticsEyebrow: "ANALYTICS",
-        statisticsDashboard: "Statistics dashboard",
         statisticsIntro: "Explore map volume, portal performance and Gil profitability.",
         allTime: "All time",
         last30Days: "Last 30 days",
@@ -233,30 +221,20 @@ const dictionaries = {
 
         // Guide & FAQ
         guideEyebrow: "HOW TO USE",
-        guideTitle: "Guide",
         guideIntro: "A quick walkthrough of the tracker, statistics and backups.",
-        guideStep1Short: "Choose a map",
-        guideStep2Short: "Enter results",
-        guideStep3Short: "Save session",
-        guideStep4Short: "Check statistics",
-        guideStep5Short: "Create a backup",
         guideChooseTitle: "Select a Treasure Map",
         guideChooseText: "Choose the map you are running. The app automatically knows its level, type and whether " +
             "it can open a treasure dungeon portal.",
         guideResultsTitle: "Enter the session results",
         guideResultsText: "Record completed maps, opened portals, dungeon clears, earned Gil and the total purchase " +
-            "cost of the maps.",
+            "cost of the maps. After adding a session, its data is stored in this browser.",
         guideStatsTitle: "Read the statistics",
-        guideStatsText: "Portal rate is calculated only from portal-eligible maps. Clear rate is calculated from " +
-            "opened portals. Profit equals earned Gil minus map purchase cost.",
+        guideStatsText: "Portal rate is the share of opened portals among completed maps marked as portal eligible " +
+            "in the map database. Clear rate is calculated from opened portals. Profit equals earned Gil minus map purchase cost.",
         guideBackupTitle: "Export & restore",
         guideBackupText: "The app itself stays on GitHub Pages. Use JSON to move or restore only your tracker data; " +
             "XLSX, ODS and CSV are generated reports.",
         faqTitle: "Frequently asked questions",
-        faqPortalQ: "What counts toward portal rate?",
-        faqPortalA: "Only completed maps marked as portal eligible in the map database are used as the denominator.",
-        faqProfitQ: "What is net profit?",
-        faqProfitA: "Net profit = Gil earned − total cost of purchased maps.",
         faqStorageQ: "Where is my data stored?",
         faqStorageA: "Your data is stored in this browser using localStorage. Updating the app on the same GitHub " +
             "Pages site does not require copying the app files; export JSON before clearing site data or moving to " +
@@ -366,7 +344,6 @@ const dictionaries = {
 
         // Statistics
         analyticsEyebrow: "ANALYSE",
-        statisticsDashboard: "Tableau de statistiques",
         statisticsIntro: "Analysez les cartes, les portails et la rentabilité en Gils.",
         allTime: "Toute la période",
         last30Days: "30 derniers jours",
@@ -384,30 +361,20 @@ const dictionaries = {
 
         // Guide & FAQ
         guideEyebrow: "MODE D'EMPLOI",
-        guideTitle: "Guide",
         guideIntro: "Guide rapide du tracker, des statistiques et des sauvegardes.",
-        guideStep1Short: "Choisir une carte",
-        guideStep2Short: "Entrer les résultats",
-        guideStep3Short: "Enregistrer",
-        guideStep4Short: "Voir les statistiques",
-        guideStep5Short: "Créer une sauvegarde",
         guideChooseTitle: "Sélectionnez une Treasure Map",
         guideChooseText: "Choisissez la carte jouée. L'application connaît son niveau, son type et si elle peut" +
             " ouvrir un portail de donjon.",
         guideResultsTitle: "Entrez les résultats",
         guideResultsText: "Enregistrez les cartes terminées, les portails ouverts, les clears, les Gils gagnés et le" +
-            " coût total des cartes.",
+            " coût total des cartes. Après l'ajout d'une session, ses données sont conservées dans ce navigateur.",
         guideStatsTitle: "Lisez les statistiques",
-        guideStatsText: "Le taux de portail utilise uniquement les cartes éligibles. Le taux de clear est calculé à " +
-            "partir des portails ouverts. Le profit est égal aux Gils gagnés moins le coût des cartes.",
+        guideStatsText: "Le taux de portail correspond aux portails ouverts rapportés aux cartes terminées marquées " +
+            "comme éligibles dans la base. Le taux de clear est calculé à partir des portails ouverts. Le profit est égal aux Gils gagnés moins le coût des cartes.",
         guideBackupTitle: "Export et restauration",
         guideBackupText: "L’application reste sur GitHub Pages. Utilisez JSON pour déplacer ou restaurer uniquement " +
             "les données du tracker ; XLSX, ODS et CSV sont des rapports.",
         faqTitle: "Questions fréquentes",
-        faqPortalQ: "Qu'est-ce qui compte dans le taux de portail ?",
-        faqPortalA: "Seules les cartes terminées marquées comme éligibles au portail servent de dénominateur.",
-        faqProfitQ: "Qu'est-ce que le profit net ?",
-        faqProfitA: "Profit net = Gils gagnés − coût total des cartes achetées.",
         faqStorageQ: "Où sont stockées mes données ?",
         faqStorageA: "Vos données sont stockées dans ce navigateur via localStorage. Une mise à jour de l’application " +
             "sur le même site GitHub Pages ne nécessite pas de copier l’application ; exportez JSON avant d’effacer " +

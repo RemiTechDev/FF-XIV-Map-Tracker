@@ -1,7 +1,7 @@
 // ============================================================================
 // Cache configuration
 // ============================================================================
-const CACHE_NAME = "ffxiv-map-tracker-v4.0.0-friendly-export-copy-1";
+const CACHE_NAME = "ffxiv-map-tracker-v4.0.0-guide-dedup-1";
 
 const LOCAL_ASSETS = [
     "./",

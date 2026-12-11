@@ -315,11 +315,6 @@ a {
     margin: 4px 0 22px;
 }
 
-.section-heading h2 {
-    margin: 5px 0 4px;
-    font-size: clamp(1.35rem, 2vw, 1.9rem);
-}
-
 .section-heading p {
     margin: 0;
     color: var(--muted);
@@ -753,49 +748,6 @@ tbody tr:hover td {
     font-size: .74rem;
 }
 
-/* ==========================================================================
-   Guide / How to use
-   ========================================================================== */
-.quick-start {
-    padding: 20px;
-    margin-bottom: 18px;
-}
-
-.quick-start-grid {
-    margin-top: 14px;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 10px;
-}
-
-.quick-start-grid > div {
-    min-width: 0;
-    padding: 13px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: rgba(0,0,0,.13);
-    display: flex;
-    align-items: center;
-    gap: 9px;
-}
-
-.quick-start-grid strong {
-    width: 25px;
-    height: 25px;
-    flex: 0 0 25px;
-    display: grid;
-    place-items: center;
-    border-radius: 999px;
-    background: var(--gold-soft);
-    color: var(--gold-strong);
-    font-size: .7rem;
-}
-
-.quick-start-grid span {
-    font-size: .74rem;
-    color: #cbd4df;
-}
-
 .guide-grid, .about-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1189,10 +1141,6 @@ body.overlay-mode #tracker-kpis {
         grid-template-columns: minmax(280px, 330px) minmax(0,1fr);
     }
 
-    .quick-start-grid {
-        grid-template-columns: repeat(3, minmax(0,1fr));
-    }
-
 }
 
 @media (max-width: 980px) {
@@ -1282,10 +1230,6 @@ body.overlay-mode #tracker-kpis {
         grid-template-columns: 1fr;
     }
 
-    .quick-start-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
     .section-heading {
         align-items: flex-start;
         flex-direction: column;
@@ -1354,10 +1298,6 @@ body.overlay-mode #tracker-kpis {
 
     .kpi-label {
         white-space: normal;
-    }
-
-    .quick-start-grid {
-        grid-template-columns: 1fr;
     }
 
     .form-panel,
@@ -1841,7 +1781,6 @@ canvas {
 /* GUIDE / FAQ */
 
 .guide-card,
-.quick-start,
 .faq-panel {
     border-radius: var(--radius-lg);
 }

@@ -347,7 +347,6 @@
             <div class="section-heading">
                 <div>
                     <span class="eyebrow" data-i18n="analyticsEyebrow">ANALYTICS</span>
-                    <h2 data-i18n="statisticsDashboard">Statistics dashboard</h2>
                     <p data-i18n="statisticsIntro">Explore map volume, portal performance and Gil profitability.</p>
                 </div>
                 <div class="stats-filters">
@@ -429,24 +428,9 @@
             <div class="section-heading">
                 <div>
                     <span class="eyebrow" data-i18n="guideEyebrow">HOW TO USE</span>
-                    <h2 data-i18n="guideTitle">Guide</h2>
                     <p data-i18n="guideIntro">A quick walkthrough of the tracker, statistics and backups.</p>
                 </div>
             </div>
-
-            <!-- ------------------------------------------------------------------ -->
-            <!-- Guide: quick start -->
-            <!-- ------------------------------------------------------------------ -->
-            <section class="panel quick-start">
-                <span class="eyebrow">QUICK START</span>
-                <div class="quick-start-grid">
-                    <div><strong>1</strong><span data-i18n="guideStep1Short">Choose a map</span></div>
-                    <div><strong>2</strong><span data-i18n="guideStep2Short">Enter results</span></div>
-                    <div><strong>3</strong><span data-i18n="guideStep3Short">Save session</span></div>
-                    <div><strong>4</strong><span data-i18n="guideStep4Short">Check statistics</span></div>
-                    <div><strong>5</strong><span data-i18n="guideStep5Short">Create a backup</span></div>
-                </div>
-            </section>
 
             <!-- ------------------------------------------------------------------ -->
             <!-- Guide: detailed steps -->
@@ -465,15 +449,17 @@
                     <h3 data-i18n="guideResultsTitle">Enter the session results</h3>
                     <p data-i18n="guideResultsText">
                         Record completed maps, opened portals, dungeon clears, earned Gil and
-                        the total purchase cost of the maps.
+                        the total purchase cost of the maps. After adding a session, its data is
+                        stored in this browser.
                     </p>
                 </article>
                 <article class="panel guide-card">
                     <span class="guide-number">03</span>
                     <h3 data-i18n="guideStatsTitle">Read the statistics</h3>
                     <p data-i18n="guideStatsText">
-                        Portal rate is calculated only from portal-eligible maps. Clear rate is
-                        calculated from opened portals. Profit equals earned Gil minus map purchase cost.
+                        Portal rate is the share of opened portals among completed maps marked as
+                        portal eligible in the map database. Clear rate is calculated from opened portals.
+                        Profit equals earned Gil minus map purchase cost.
                     </p>
                 </article>
                 <article class="panel guide-card">
@@ -496,17 +482,6 @@
                         <h3 data-i18n="faqTitle">Frequently asked questions</h3>
                     </div>
                 </div>
-                <details>
-                    <summary data-i18n="faqPortalQ">What counts toward portal rate?</summary>
-                    <p data-i18n="faqPortalA">
-                        Only completed maps marked as portal eligible in the map database are used
-                        as the denominator.
-                    </p>
-                </details>
-                <details>
-                    <summary data-i18n="faqProfitQ">What is net profit?</summary>
-                    <p data-i18n="faqProfitA">Net profit = Gil earned − total cost of purchased maps.</p>
-                </details>
                 <details>
                     <summary data-i18n="faqStorageQ">Where is my data stored?</summary>
                     <p data-i18n="faqStorageA">
