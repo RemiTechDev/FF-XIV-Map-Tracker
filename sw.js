@@ -1,13 +1,15 @@
 // ============================================================================
 // Cache configuration
 // ============================================================================
-const CACHE_NAME = "ffxiv-map-tracker-v4.0.0-app-modules-1";
+const CACHE_NAME = "ffxiv-map-tracker-v4.0.0-favicon-1";
 
 const LOCAL_ASSETS = [
     "./",
     "./index.html",
     "./styles.css",
     "./manifest.json",
+    "./favicon.ico?v=favicon-1",
+    "./favicon.svg?v=favicon-1",
     "./assets/icons/icon-192.png",
     "./assets/icons/icon-512.png",
     "./js/app.js",
