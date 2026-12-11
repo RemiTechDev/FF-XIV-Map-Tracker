@@ -6,6 +6,8 @@ This document describes the structure and development workflow for **FFXIV Map T
 
 The application itself does not require Node.js, Python, a backend server or a build step.
 
+Node.js 22 or newer is only needed to run the optional automated tests.
+
 It uses:
 
 - HTML
@@ -51,6 +53,15 @@ FF-XIV-Map-Tracker/
 │   └── icons/
 ├── docs/
 ├── js/
+│   ├── app/
+│   │   ├── dom.js
+│   │   ├── events.js
+│   │   ├── form.js
+│   │   ├── helpers.js
+│   │   ├── navigation.js
+│   │   ├── state.js
+│   │   ├── statistics.js
+│   │   └── tracker.js
 │   ├── export/
 │   ├── statistics/
 │   ├── app.js
@@ -58,6 +69,8 @@ FF-XIV-Map-Tracker/
 │   ├── i18n.js
 │   ├── mapsData.js
 │   └── storage.js
+├── tests/
+│   └── app-data.test.js
 ├── index.html
 ├── manifest.json
 ├── styles.css
@@ -79,15 +92,22 @@ Avoid rigid content widths where tables or canvases can overflow. Use `minmax()`
 
 ### `js/app.js`
 
-Main UI/controller layer:
+Application entry point. It initializes the UI and connects the focused modules in `js/app/`.
 
-- application startup,
-- forms,
-- navigation,
-- rendering,
-- session edit/delete,
-- statistics filters,
-- export/import actions.
+### `js/app/`
+
+UI modules grouped by responsibility:
+
+- `dom.js` — shared selectors and cached DOM elements.
+- `state.js` — current application data and edit state.
+- `helpers.js` — display formatting, notifications and save indicator.
+- `form.js` — form setup, validation, reset and session editing.
+- `tracker.js` — summary, map table and session history rendering.
+- `statistics.js` — statistics filtering and chart updates.
+- `navigation.js` — views, language, compact mode and mobile menu.
+- `events.js` — user actions, persistence, import and export handlers.
+
+Storage and calculations remain in their existing independent modules. UI modules share the single application state from `state.js`; the stored V4 schema and `localStorage` keys are unchanged.
 
 ### `js/mapsData.js`
 
@@ -154,6 +174,16 @@ Charts should consume calculated data and should not become a second source of b
 - `excelExport.js` — styled XLSX report.
 - `odsExport.js` — ODS workbook.
 - `bundleExport.js` — complete ZIP bundle.
+
+## Automated tests
+
+Run the dependency-free Node.js test suite with:
+
+```bash
+node --test tests
+```
+
+The tests cover V4 storage operations, V3 migration, backup validation, settings, calculations and filters. The browser UI should still be smoke-tested through a local HTTP server because the app uses DOM APIs, ES modules and a service worker.
 
 ## Adding a map
 

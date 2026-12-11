@@ -1,7 +1,7 @@
 // ============================================================================
 // Cache configuration
 // ============================================================================
-const CACHE_NAME = "ffxiv-map-tracker-v4.0.0-guide-heading-dedup-2";
+const CACHE_NAME = "ffxiv-map-tracker-v4.0.0-app-modules-1";
 
 const LOCAL_ASSETS = [
     "./",
@@ -11,6 +11,14 @@ const LOCAL_ASSETS = [
     "./assets/icons/icon-192.png",
     "./assets/icons/icon-512.png",
     "./js/app.js",
+    "./js/app/dom.js",
+    "./js/app/events.js",
+    "./js/app/form.js",
+    "./js/app/helpers.js",
+    "./js/app/navigation.js",
+    "./js/app/state.js",
+    "./js/app/statistics.js",
+    "./js/app/tracker.js",
     "./js/mapsData.js",
     "./js/storage.js",
     "./js/calculations.js",

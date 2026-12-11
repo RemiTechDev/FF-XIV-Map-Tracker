@@ -120,6 +120,15 @@ FF-XIV-Map-Tracker/
 │   ├── DEVELOPMENT.md
 │   └── EXPORTS.md
 ├── js/
+│   ├── app/
+│   │   ├── dom.js
+│   │   ├── events.js
+│   │   ├── form.js
+│   │   ├── helpers.js
+│   │   ├── navigation.js
+│   │   ├── state.js
+│   │   ├── statistics.js
+│   │   └── tracker.js
 │   ├── export/
 │   │   ├── bundleExport.js
 │   │   ├── csvExport.js
@@ -134,6 +143,8 @@ FF-XIV-Map-Tracker/
 │   ├── i18n.js
 │   ├── mapsData.js
 │   └── storage.js
+├── tests/
+│   └── app-data.test.js
 ├── index.html
 ├── manifest.json
 ├── styles.css
