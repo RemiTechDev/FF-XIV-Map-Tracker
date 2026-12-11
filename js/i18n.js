@@ -80,7 +80,6 @@ const dictionaries = {
         portalRateByMap: "Portal rate według mapy",
 
         // Guide & FAQ
-        guideEyebrow: "JAK KORZYSTAĆ",
         guideIntro: "Krótka instrukcja trackera, statystyk i kopii zapasowych.",
         guideChooseTitle: "Wybierz Treasure Map",
         guideChooseText: "Wybierz mapę, którą robisz. Aplikacja zna jej poziom, typ oraz informację, czy może otworzyć " +
@@ -220,7 +219,6 @@ const dictionaries = {
         portalRateByMap: "Portal rate by map",
 
         // Guide & FAQ
-        guideEyebrow: "HOW TO USE",
         guideIntro: "A quick walkthrough of the tracker, statistics and backups.",
         guideChooseTitle: "Select a Treasure Map",
         guideChooseText: "Choose the map you are running. The app automatically knows its level, type and whether " +
@@ -360,7 +358,6 @@ const dictionaries = {
         portalRateByMap: "Taux de portail par carte",
 
         // Guide & FAQ
-        guideEyebrow: "MODE D'EMPLOI",
         guideIntro: "Guide rapide du tracker, des statistiques et des sauvegardes.",
         guideChooseTitle: "Sélectionnez une Treasure Map",
         guideChooseText: "Choisissez la carte jouée. L'application connaît son niveau, son type et si elle peut" +
