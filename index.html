@@ -1,21 +1,45 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0b0f16">
-    <meta name="description" content="FFXIV Treasure Map tracker with portal, clear and Gil statistics.">
-    <title>FFXIV Map Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#050812">
+    <meta name="color-scheme" content="dark">
+
+    <meta
+            name="description"
+            content="RemiTech FFXIV Map Tracker — narzędzie do śledzenia Treasure Maps, portali, dungeonów, Gil oraz statystyk w Final Fantasy XIV."
+    >
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="FFXIV Map Tracker — RemiTech">
+    <meta
+            property="og:description"
+            content="Śledź sesje Treasure Maps, portale, dungeon clears i zyski Gil."
+    >
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://remitech.com.pl/projects/ffxiv-map-tracker/">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <link rel="apple-touch-icon" href="/assets/ui/brand/mark.webp">
 
     <link rel="manifest" href="manifest.json">
-    <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
-    <link rel="stylesheet" href="styles.css?v=brand-compact-2">
+
+    <title>FFXIV Map Tracker — RemiTech</title>
+
+    <link rel="stylesheet" href="styles.css?v=brand-3">
 
     <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 </head>
+
 <body>
 
 <!-- Main application shell -->
@@ -25,27 +49,28 @@
          ====================================================================== -->
     <aside class="sidebar" id="sidebar">
         <!-- RemiTech branding links to the portfolio; this tracker is a separate app. -->
+
         <div class="brand">
             <a
                     class="brand-home"
                     href="https://remitech.com.pl/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="RemiTech — official website"
+                    aria-label="RemiTech — strona główna"
             >
                 <img
                         class="brand-emblem"
                         src="assets/brand/emblem.webp"
                         alt=""
-                        width="34"
-                        height="34"
+                        width="36"
+                        height="36"
                 >
                 <span class="brand-name">RemiTech</span>
             </a>
 
             <div class="brand-copy">
                 <strong>FFXIV Map Tracker</strong>
-                <small data-i18n="brandTagline">Treasure Map journal & analytics</small>
+                <small data-i18n="brandTagline">
+                    Treasure Map journal & analytics
+                </small>
             </div>
         </div>
 
@@ -656,29 +681,38 @@
         <!-- ==================================================================
              Application footer — branding for this standalone tracker.
              ================================================================== -->
+
+
         <footer class="app-footer" aria-label="RemiTech copyright information">
+
             <a
                     class="app-footer-brand"
                     href="https://remitech.com.pl/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Visit RemiTech"
+                    aria-label="RemiTech — strona główna"
             >
                 <img
-                        class="app-footer-emblem"
                         src="assets/brand/full-logo.webp"
-                        alt=""
-                        width="30"
-                        height="30"
+                        alt="RemiTech"
+                        width="140"
+                        height="40"
                         loading="lazy"
                         decoding="async"
                 >
             </a>
 
+            <p class="app-footer-description">
+                AI · Game development · Software engineering · Storytelling
+            </p>
+
             <p class="app-footer-rights">
                 © 2026 RemiTech. Wszelkie prawa zastrzeżone.
             </p>
+
         </footer>
+
+
     </main>
 </div>
 

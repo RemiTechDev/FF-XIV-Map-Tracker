@@ -1,0 +1,172 @@
+<svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 64 64"
+        width="64"
+        height="64"
+>
+    <defs>
+
+        <!-- Tło -->
+        <radialGradient
+                id="bg"
+                cx="50%"
+                cy="42%"
+                r="65%"
+        >
+            <stop
+                    offset="0%"
+                    stop-color="#2b1747"
+            />
+
+            <stop
+                    offset="65%"
+                    stop-color="#160d2a"
+            />
+
+            <stop
+                    offset="100%"
+                    stop-color="#0d0818"
+            />
+        </radialGradient>
+
+
+        <!-- Złoty gradient -->
+        <linearGradient
+                id="gold"
+                x1="12"
+                y1="8"
+                x2="52"
+                y2="56"
+                gradientUnits="userSpaceOnUse"
+        >
+            <stop
+                    offset="0%"
+                    stop-color="#fff0c4"
+            />
+
+            <stop
+                    offset="32%"
+                    stop-color="#e9c77f"
+            />
+
+            <stop
+                    offset="70%"
+                    stop-color="#d1a25f"
+            />
+
+            <stop
+                    offset="100%"
+                    stop-color="#f0d99f"
+            />
+        </linearGradient>
+
+
+        <!-- Fioletowo-złoty pierścień -->
+        <linearGradient
+                id="violetRing"
+                x1="10"
+                y1="10"
+                x2="54"
+                y2="54"
+                gradientUnits="userSpaceOnUse"
+        >
+            <stop
+                    offset="0%"
+                    stop-color="#d1c1ff"
+                    stop-opacity="0.8"
+            />
+
+            <stop
+                    offset="50%"
+                    stop-color="#9d78e8"
+                    stop-opacity="0.45"
+            />
+
+            <stop
+                    offset="100%"
+                    stop-color="#e4bd79"
+                    stop-opacity="0.65"
+            />
+        </linearGradient>
+
+
+        <!-- Delikatny glow -->
+        <filter
+                id="glow"
+                x="-30%"
+                y="-30%"
+                width="160%"
+                height="160%"
+        >
+            <feGaussianBlur
+                    stdDeviation="1.5"
+                    result="blur"
+            />
+
+            <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+
+    </defs>
+
+
+    <!-- Główne tło -->
+    <circle
+            cx="32"
+            cy="32"
+            r="29"
+            fill="url(#bg)"
+    />
+
+
+    <!-- Zewnętrzny złoty ring -->
+    <circle
+            cx="32"
+            cy="32"
+            r="28.5"
+            fill="none"
+            stroke="url(#gold)"
+            stroke-width="2"
+    />
+
+
+    <!-- Wewnętrzny ring -->
+    <circle
+            cx="32"
+            cy="32"
+            r="24"
+            fill="none"
+            stroke="url(#violetRing)"
+            stroke-width="1"
+    />
+
+
+    <!-- Subtelna poświata w centrum -->
+    <circle
+            cx="32"
+            cy="32"
+            r="17"
+            fill="#9d78e8"
+            opacity="0.055"
+    />
+
+
+    <!-- Litera R -->
+    <text
+            x="32"
+            y="43"
+            text-anchor="middle"
+            font-family="Georgia, 'Times New Roman', serif"
+            font-size="35"
+            font-weight="500"
+            fill="url(#gold)"
+            stroke="#f7dfaa"
+            stroke-width="0.25"
+            filter="url(#glow)"
+    >
+        R
+    </text>
+
+</svg>
